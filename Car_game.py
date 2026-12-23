@@ -1,3 +1,4 @@
+
 command=""
 started= False
 while command.lower() != "quit": 
@@ -25,3 +26,4 @@ while command.lower() != "quit":
         break
     else:
         print("I don't understand that...")
+
